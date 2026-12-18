@@ -6,7 +6,6 @@ import {
   Palette,
   Puzzle,
 } from "lucide-react";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { clubs } from "@/data/clubs";
 
@@ -27,7 +26,6 @@ export const metadata = {
 export default function ClubsPage() {
   return (
     <div className="min-h-screen bg-surface dark:bg-[#12101f]">
-      <Header />
       <main className="mx-auto w-full max-w-[1180px] px-4 pb-16 pt-5 sm:px-6 lg:px-8">
         <div className="rounded-2xl bg-navy px-5 py-7 sm:px-7">
           <h1 className="text-[24px] font-extrabold text-white sm:text-[28px]">

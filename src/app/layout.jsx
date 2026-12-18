@@ -1,4 +1,5 @@
 import { Poppins } from "next/font/google";
+import Header from "@/components/Header";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -24,7 +25,10 @@ export default function RootLayout({ children }) {
           }}
         />
       </head>
-      <body className={`${poppins.variable} font-sans`}>{children}</body>
+      <body className={`${poppins.variable} font-sans`}>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }

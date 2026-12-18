@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FeaturedEvents from "@/components/FeaturedEvents";
 import { benefits, stats, steps } from "@/data/home";
@@ -7,8 +6,6 @@ import { benefits, stats, steps } from "@/data/home";
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-white dark:bg-[#12101f]">
-      <Header />
-
       <main>
         <section className="mx-auto w-full max-w-[1180px] px-4 pt-5 sm:px-6 lg:px-8">
           <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-br from-[#E8E2FB] via-[#F6F2FA] to-[#FDE68A] px-5 pb-10 pt-12 text-center dark:from-[#2a2350] dark:via-[#241f3d] dark:to-[#4a3b1e] sm:px-10 sm:pb-12 sm:pt-14">

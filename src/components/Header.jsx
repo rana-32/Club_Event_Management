@@ -16,6 +16,11 @@ const links = [
 export default function Header({ variant = "brand" }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+
+  if (pathname === "/login" || pathname === "/signup") {
+    return null;
+  }
+
   const textBrand = variant === "text";
 
   return (
